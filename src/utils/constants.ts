@@ -1,6 +1,6 @@
 export const FunctionNames ={
-    CREATE_CONTAINER:"CreateContainer",
-    LIST_CONTAINERS:"ListContainers",
-    LIST_BLOBS: "ListBlobs",
-    UPLOAD_BLOB:"UploadBlob"
+    CREATE_CONTAINER:"createcontainer",
+    LIST_CONTAINERS:"containers",
+    LIST_BLOBS: "blobs",
+    UPLOAD_BLOB:"upload"
 } as const

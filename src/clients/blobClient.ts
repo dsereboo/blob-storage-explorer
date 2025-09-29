@@ -69,6 +69,4 @@ export const CreateBlobStorageClientWithDefaultCredential=()=>{
     }
 }
 
-export const GetContainerClient=(name:string)=>{
-    return CreateBlobServiceClient().getContainerClient(name)
-}
+

@@ -2,6 +2,7 @@ import { app, HttpResponse } from "@azure/functions";
 import { FunctionNames } from "../../utils/constants";
 import { createContainer } from "../../services/blobService";
 
+//add zod validation
 interface CreateContainerRq {
   name: string;
 }
